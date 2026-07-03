@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUNERO — Swiss Eyewear. Zeitlos entworfen.</title>
+<meta name="description" content="LUNERO ist eine Schweizer Unisex-Sonnenbrillen-Marke. Minimalistisch entworfen, aus hochwertigen Materialien gefertigt. Entdecken Sie Urban Square.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="#" class="logo" aria-label="LUNERO Startseite">LUNERO</a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Hauptnavigation">
+      <a href="#kollektion">Kollektion</a>
+      <a href="#marke">Marke</a>
+      <a href="#haltung">Haltung</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#kollektion" class="btn btn-primary btn-sm">Jetzt entdecken</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Swiss Eyewear · Seit Genf</p>
+        <h1>Klarheit ist<br>die schönste Form.</h1>
+        <p class="hero-lede">Urban Square — eine Sonnenbrille, reduziert auf das Wesentliche. Handgefertigte Fassung, präzise Linien, für jedes Gesicht.</p>
+        <div class="hero-actions">
+          <a href="#kollektion" class="btn btn-primary">Kollektion ansehen</a>
+          <a href="#marke" class="btn btn-ghost">Unsere Haltung</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="hero-ring"></div>
+        <svg class="hero-glasses" viewBox="0 0 240 90" xmlns="http://www.w3.org/2000/svg">
+          <line x1="14" y1="30" x2="-16" y2="14" class="temple"/>
+          <line x1="226" y1="30" x2="256" y2="14" class="temple"/>
+          <path d="M78 34 C92 22, 148 22, 162 34" class="bridge"/>
+          <rect x="12" y="20" width="66" height="48" rx="7" class="lens"/>
+          <rect x="162" y="20" width="66" height="48" rx="7" class="lens"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true"><span></span>Scrollen</div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values" id="haltung">
+    <div class="wrap">
+      <div class="values-grid">
+        <div class="value reveal">
+          <span class="value-index">01</span>
+          <h3>Reduziertes Design</h3>
+          <p>Jede Linie hat einen Zweck. Keine überflüssigen Details, kein lautes Logo — nur Form, die Bestand hat.</p>
+        </div>
+        <div class="value reveal">
+          <span class="value-index">02</span>
+          <h3>Ehrliche Materialien</h3>
+          <p>Bio-Acetat und handpoliertes Edelstahl. Materialien, die mit der Zeit an Charakter gewinnen statt zu verschleissen.</p>
+        </div>
+        <div class="value reveal">
+          <span class="value-index">03</span>
+          <h3>Für alle gemacht</h3>
+          <p>Unisex geschnitten, in drei Fassungsbreiten gefertigt. Eine Form, die auf jedem Gesicht ruhig wirkt.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+  <section class="product" id="kollektion">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Das Modell</p>
+        <h2>Urban Square</h2>
+        <p class="section-lede">Die geometrische Fassung, die unsere Marke definiert. Erhältlich in drei Farbwelten.</p>
+      </div>
+
+      <div class="product-showcase reveal">
+        <div class="product-visual">
+          <div class="product-ring" id="productRing"></div>
+          <svg class="product-glasses" id="productGlasses" viewBox="0 0 240 90" xmlns="http://www.w3.org/2000/svg" data-variant="black">
+            <line x1="14" y1="30" x2="-16" y2="14" class="temple"/>
+            <line x1="226" y1="30" x2="256" y2="14" class="temple"/>
+            <path d="M78 34 C92 22, 148 22, 162 34" class="bridge"/>
+            <rect x="12" y="20" width="66" height="48" rx="7" class="lens"/>
+            <rect x="162" y="20" width="66" height="48" rx="7" class="lens"/>
+          </svg>
+        </div>
+
+        <div class="product-info">
+          <h3 id="productName">Urban Square — Black</h3>
+          <p class="product-desc" id="productDesc">Tiefes, mattes Schwarz mit rauchgrauen Gläsern. Zeitlos und vielseitig — das Fundament der Kollektion.</p>
+          <p class="product-price">CHF 289.—</p>
+
+          <fieldset class="variant-picker" id="variantPicker">
+            <legend>Farbe wählen</legend>
+            <button type="button" class="variant-swatch is-active" data-variant="black" data-name="Black" data-price="CHF 289.—" data-desc="Tiefes, mattes Schwarz mit rauchgrauen Gläsern. Zeitlos und vielseitig — das Fundament der Kollektion." style="--swatch:#211d19;" aria-pressed="true">
+              <span class="visually-hidden">Black</span>
+            </button>
+            <button type="button" class="variant-swatch" data-variant="amber" data-name="Amber" data-price="CHF 289.—" data-desc="Warmes Bernstein-Acetat mit bronzefarbenen Gläsern. Der wärmste Ton der Kollektion." style="--swatch:#b3742c;" aria-pressed="false">
+              <span class="visually-hidden">Amber</span>
+            </button>
+            <button type="button" class="variant-swatch" data-variant="blue" data-name="Blue" data-price="CHF 289.—" data-desc="Tiefes Petrolblau, poliert bis zum seidigen Glanz. Für einen kühlen, klaren Auftritt." style="--swatch:#31506b;" aria-pressed="false">
+              <span class="visually-hidden">Blue</span>
+            </button>
+          </fieldset>
+
+          <div class="product-actions">
+            <a href="#kontakt" class="btn btn-primary">In den Warenkorb</a>
+            <a href="#kontakt" class="btn btn-ghost">Grössen &amp; Passform</a>
+          </div>
+
+          <ul class="product-meta">
+            <li>Bio-Acetat Fassung, handpoliert</li>
+            <li>Polarisierte Gläser, UV400</li>
+            <li>Inkl. Lederetui &amp; Putztuch</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND STORY -->
+  <section class="story" id="marke">
+    <div class="wrap story-inner">
+      <div class="story-copy reveal">
+        <p class="eyebrow">Die Marke</p>
+        <h2>Entworfen in der Schweiz, gedacht für die Welt.</h2>
+        <p>LUNERO entsteht aus der Überzeugung, dass gutes Design leise ist. Wir zeichnen jede Fassung so lange, bis nichts mehr wegzulassen ist — und fertigen sie dann in kleinen Auflagen, mit Sorgfalt statt Eile.</p>
+        <p>Keine Saisonkollektionen, keine kurzlebigen Trends. Nur Objekte, die man lange trägt.</p>
+      </div>
+      <blockquote class="story-quote reveal">
+        <p>„Eine Sonnenbrille sollte man am Ende des Tages vergessen haben — weil sie einfach zu einem gehört.“</p>
+        <cite>— Studio LUNERO, Genf</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="kontakt">
+    <div class="wrap newsletter-inner reveal">
+      <h2>Bleiben Sie in Verbindung.</h2>
+      <p>Neue Fassungen, limitierte Auflagen und Einblicke in unser Atelier — direkt in Ihr Postfach.</p>
+      <form class="newsletter-form" id="newsletterForm" novalidate>
+        <label for="newsletterEmail" class="visually-hidden">E-Mail-Adresse</label>
+        <input type="email" id="newsletterEmail" name="email" placeholder="Ihre E-Mail-Adresse" required autocomplete="email">
+        <button type="submit" class="btn btn-primary">Anmelden</button>
+      </form>
+      <p class="newsletter-note" id="newsletterNote" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="#" class="logo logo-footer">LUNERO</a>
+    <nav class="footer-nav" aria-label="Footer-Navigation">
+      <a href="#kollektion">Kollektion</a>
+      <a href="#marke">Marke</a>
+      <a href="#haltung">Haltung</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="footer-social" aria-label="Soziale Netzwerke">
+      <a href="#" aria-label="LUNERO auf Instagram">Instagram</a>
+      <a href="#" aria-label="LUNERO auf Pinterest">Pinterest</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 LUNERO — Genf, Schweiz. Alle Rechte vorbehalten.</p>
+    <nav class="footer-legal" aria-label="Rechtliches">
+      <a href="#">Impressum</a>
+      <a href="#">Datenschutz</a>
+      <a href="#">AGB</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
